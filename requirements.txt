@@ -1,0 +1,19 @@
+# ===== Desktop UI Framework =====
+PySide6>=6.6.0
+
+# ===== Backend Server =====
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+
+# ===== Database =====
+pymssql>=2.2.11
+
+# ===== HTTP & Configuration =====
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# ===== AI Services =====
+anthropic>=0.25.0
+transformers>=4.40.0
+torch>=2.2.0
